@@ -1,0 +1,2 @@
+# automateshopify
+auto
